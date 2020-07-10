@@ -1,5 +1,5 @@
 ###  项目介绍
-* [基本信息](https://github.com/zzcyyz/initial-data-of-2020SRT/wiki/项目介绍)
+* [基本信息](https://github.com/zzcyyz/initial-data-of-2020SRT/wiki/基本信息)
 * 样本选取
 * 统计方法
 ### 原始数据：2006年
