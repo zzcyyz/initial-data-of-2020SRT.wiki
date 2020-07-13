@@ -1,0 +1,110 @@
+===基本信息===
+*'''论文标题'''：WTO补贴规则对中国国有企业改革的规制
+
+*'''专业'''：法学
+
+*'''毕业时间'''：2006年
+===中文摘要===
+在一定程度上，当今国有企业改革法律研究中存在着关于WTO补贴规则的忽视和误解。一方面，这些忽视和误解的根源来自于对于规制中国的WTO补贴规则的渊源认识不充分,而另一方面，这些忽视和误解的延续和传播很可能导致改革后的国有企业承受WTO其他成员的反补贴措施的风险。
+
+约束中国政府的WTO法律渊源不光包括GATT和《SCM协定》这样的多边协定，而且还包括中国在《入世议定书》和《工作组报告》中也做出了大量的实质性的具体承诺。
+
+本文随后澄清了WTO补贴规则对中国规制的不容乐观的真实状况。然后，在此基础上，以国有企业改革中的“债转股”的做法为例，分析了国有企业改革中的措施在WTO规则下遭遇反补贴措施的可能性。最后作者提出了国有企业改革中协调对国有企业的援助需要与遵守WTO补贴规则的需要的几条意见。
+
+===英文摘要===
+To some extent, the regulations of subsidies under WTO are ignored or misunderstood in the research concerning Reform of State-owned Enterprises (SOEs).  '''On one hand<sup>[AC]</sup>''', the origin of ignorance and misunderstanding is the result of the inadequate knowledge of the '''Sources<sup>[CP]</sup>''' of WTO Rules binding on China.  On the other side, the continuance and dissemination of ignorance and misunderstanding will cause the SOEs to bear the risk of countervailing measures by other members of WTO.
+The resources of WTO law binding on China do not just contain multilateral agreements such as GATT and SCM Agreement, but also a lot of material promises in China Accession Protocol and Work Group Report.
+Based on the real regulation of WTO to Chinese government’s subsidies policies, the author use the example of “debt to equity” to analyze the possibility for SOEs which benefited from government’s reform policies to encounter other member’s countervailing measures.  Lastly, '''author<sup>[AC]</sup>''' gives some pieces of advices to get a harmonized result balancing between the need to aid SOEs in reforms and the need to obey the '''WTO subsidy rules<sup>[CP]</sup>'''.
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+| 2    
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+| 2    
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+|     
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+|      
+|}
