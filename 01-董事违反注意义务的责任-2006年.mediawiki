@@ -9,9 +9,9 @@
 
 本文主要通过比较分析和案例研究的方法对董事注意义务的理论的提出、标准、构成要件以及董事违反注意义务责任的缓和免除机制进行论述。本文亦对完善我国《公司法》中董事注意义务制度提出了一些意见和建议。
 ===英文摘要===
-In corporation law, the duty of care is one of important parts of board directors’ duties. The duty of care for board directors has an important realistic meaning for guiding and valuing board directors’ behaviors.
+In corporation law, the duty of care is one of '''important<sup>[AC],[CONJ]</sup>''' parts of board directors’ duties. The duty of care for board directors has an important '''realistic meaning<sup>[WC]</sup>''' for guiding and valuing board directors’ behaviors.
 
-These essay mainly exposits the liabilities that board directors breach the duty of care through using the methods of the comparative analysis and case research. The content includes the standard of the duty of care, the business judgment rule and board director’s liability easing system. This essay also proposes some opinions for improving China’s Corporation Law about board directors' duty of care. 
+'''These<sup>[SP]</sup>''' essay mainly exposits the liabilities '''that<sup>[CONJ]</sup>''' board directors breach the duty of care '''through<sup>[PREP]</sup>''' using the methods of the comparative analysis and case research. The content includes the standard of the duty of care, the business judgment rule and board director’s liability easing system. This essay also proposes some opinions for improving China’s Corporation Law about board directors' duty of care. 
 
 ===错误统计===
 
