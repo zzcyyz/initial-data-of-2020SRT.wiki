@@ -1,0 +1,105 @@
+===基本信息===
+*'''论文标题'''：利用P2P软件共享淫秽电子信息行为的成因、定性与规制
+
+*'''专业'''：法学
+
+*'''毕业时间'''：2007年
+===中文摘要===
+随着网络技术的发展与运用，利用根据Peer-to-Peer（简称P2P）技术原理开发的应用软件传播淫秽电子信息的现象愈演愈烈并有蔓延失控之势。P2P软件为用户提供的“共享”功能是行为人传播淫秽电子信息的主要途径。文章以在北京高校风靡的Maze软件为例，首先对P2P软件的技术特点与Maze的系统优势进行实证研究，揭示了“共享”这一传播方式与传统的利用互联网站传播淫秽物品的区别和对现行法律提出的严峻挑战。在此基础上，文章从现行法律规制的漏洞与滞后、Maze积分机制的激励、Maze非法文件屏蔽技术的局限与处罚规则的乏力等方面分析了此现象多方面的成因。文章着重研究了利用P2P软件共享淫秽电子信息行为的法律定性，对诸如“共享”行为的法律定性、Maze积分的法律定性、多镜像下载情形下的数个共享行为的法律定性等问题进行了初步的开创性的探讨。文章认为，利用P2P软件共享淫秽电子信息的行为应视是否具备法定情形而分别构成传播淫秽物品罪或传播淫秽物品牟利罪。文章对P2P环境下认定传播淫秽物品罪的几类特殊问题一并进行了讨论，并且对网络犯罪刑法规制的必要性、模式选择和技术中立原则提出了建议。
+
+===英文摘要===
+With the development and application of the network technology, spreading pornographic electronic information by means of software developed from peer-to-peer (hereinafter referred to as P2P) technology has become increasingly worse and has the tendency of out of control. “Sharing” function provided by P2P software has been the main method for the doer to do so. The article took “Maze” as an example to make an empirical research on the technical characteristic of P2P and the superiority of Maze. '''In above foundation,<sup>[WC]</sup>''' the article analyzed various reasons of this phenomenon. The article centralized its attention on the research of '''legal nature<sup>[AC]</sup>''' of spreading pornographic electronic information by means of “sharing” function. The main conclusion of this article is that such behavior should be punished as the crime of spreading pornographic articles for seeking profits or the crime of spreading pornographic articles according to '''the Criminal Law<sup>[AC],[CP]</sup>'''. The article also discussed some special questions about the crime of spreading pornographic articles under the circumstance of P2P, and put forward some suggestions on the necessity of criminal law constraint on network crimes and the principle of technology neutrality, etc.
+
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+| 2    
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+| 1    
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+|      
+|}
