@@ -91,7 +91,7 @@ This paper analyzes the '''distribution<sup>[WC]</sup>''', formation, inheritanc
 | rowspan="2" | 排版/撰写错误
 | TP   
 | 排版错误     
-| 1     
+|      
 |-
 | OT   
 | 其他错误     
