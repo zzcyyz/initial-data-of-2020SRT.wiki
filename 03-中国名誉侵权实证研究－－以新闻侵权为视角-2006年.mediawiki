@@ -106,5 +106,5 @@ A research method of case analysis is adopted in this article. After reviewing e
 | rowspan="1" | 特殊问题
 | IT   
 | 翻译缺失     
-|      
+| 1     
 |}
