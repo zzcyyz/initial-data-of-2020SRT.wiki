@@ -1,0 +1,105 @@
+===基本信息===
+*'''论文标题'''：革命尚未成功:开放存取与学术期刊文章的版权制度
+
+*'''专业'''：法学
+
+*'''毕业时间'''：2019年
+===中文摘要===
+开放存取是互联网时代下一种全新的出版模式。这种模式在很大程度上解放了深受商业出版商剥削的读者,但是对于研究者和整个学术界而言,开放存取的利弊之争从未停息.。人们有这样的担忧:这种模式在经济上可持续吗?它如何保证学术文章的质量?最重要的,它违反版权制度吗?本文将一一回应这些疑问, 并为建设更完善的制度提出一些可能的改进方案。同时本文也思考了开放存取运动和私有制下的版权制度之间的关系。
+
+===英文摘要===
+Open Access is a brand new model of publishing journal articles, under which the readers who used to suffer from '''magnate publishers<sup>[WC]</sup>''' can now easily access academic resources. Nevertheless. for the researchers and academia as a whole. is this movement really beneficial? Opinions diverge. People are concerned over whether Open Access is economically sustainable, how to take care of its quality control, and most significantly, whether Open Access violates copyright law. This article will respond to these worries, and propose several improvement measures in the hope of constructing a better regime. This article also contemplates the relationship between Open Access movement and Copyright as part of the Private Ownership System.
+ 
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+|     
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+| 1    
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+|      
+|}
