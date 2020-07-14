@@ -1,0 +1,105 @@
+===基本信息===
+*'''论文标题'''：亲缘、地缘与社会关系网络:清至⺠国徽州“亲族先买”现象研究
+
+*'''专业'''：历史学
+
+*'''毕业时间'''：2019年
+===中文摘要===
+“亲族先买”指唐宋以降,在田宅等“不动产”的交易过程中,原业主需要优先问询亲族是否有购买意愿的一种现象。通过对契约与诉讼等材料的质性研究, 归纳出交易参与者可能身份关系的“关系表征”。基于整体的统计分析与个别村落的个案研究,看到不同村落间交易模式的差异是十分显著的,以当地宗族势力、多姓杂居程度等因素为转移。由此,把不同村落的交易网络归纳为A型与Z型, 并归纳出相关影响因素。此外,中人群体在土地交易网络中具有其独特的能动性。
+对于“亲族先买”的惯俗来说,中人既可以作为同族人维持此种现象的延续,亦可以作为异姓亲眷参与其中,推动交易跨越亲缘与地缘的限制。
+
+===英文摘要===
+The rule of kinship pre- emption (亲族先买) refers to the phenomenon that in the trade of farmland and '''house<sup>[SP]</sup>''', the original owner needs to ask whether his relatives have '''purchase intention<sup>[AC]</sup>''' first. Through a qualitative research on land deeds and confessions, the various representations of different relatives among the transaction parties were categorized. Next, through an overall statistical analysis and case study based on individual villages, the differences of transaction patterns of different villages were significant, which were impacted by the clan force and the degree of co-habitation of multiple clans. Therefore, the land transaction network of different villages can be generalized into type A and type Z, influenced by the factors aforementioned. In addition the local mediators (中人) can either maintain the existing estate trade network, or push it beyond the geographical or familial boundaries.
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+| 1    
+|-
+| SP   
+| 单复数       
+| 1     
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+|     
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+| 1    
+|}
