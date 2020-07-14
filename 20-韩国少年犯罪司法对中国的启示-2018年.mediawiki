@@ -1,0 +1,105 @@
+===基本信息===
+*'''论文标题'''：韩国少年犯罪司法对中国的启示
+
+*'''专业'''：法学
+
+*'''毕业时间'''：2018年
+===中文摘要===
+为了促进少年的健康成长,在韩国少年犯罪司法实践中,大多数案件通过保护处分和附条件不起诉方法处理。依据非行的内容、犯罪的种类、罪情程度采取不同的保护处分和附条件不起诉措施。对受附条件不起诉少年的教育、观察、教导已形成覆盖全国范围的统一体系,从非行少年的发现,鉴定到矫治的程序上己实现了多样化、专业化和科学化。此外,韩国少年法保障了韩国少年庭法官和检察官在审理保护案件和刑事案件中采取矫治措施的裁量权。韩中两国对于少年案件处理上都在强调“以教育为主,惩罚为辅”的基本原则,韩国少年司法的实践及其帮教支持体系对于中国少年司法有着一定借鉴意义。
+
+===英文摘要===
+In order to promote the healthy growth of juveniles, almost half of juvenile criminal cases are conditionally suspended in Korea based on the degree of crime and its type. Korea has already built a national correctional system for juvenile delinquents.
+From the discovery of the crime to a conviction of juvenile cases, the Korean correctional system of juvenile criminal procedure is diversified, specialized and scientific. Additionally, Both Korean judges and prosecutors have a broad discretionary authority of sending juvenile delinquents to a correctional institution rather than direct punishment. China may be able to use experiences of Korea with respect to the correctional system of conditionally suspended criminal cases as it revises on juvenile system.
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+|     
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+|     
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+| 1     
+|}
