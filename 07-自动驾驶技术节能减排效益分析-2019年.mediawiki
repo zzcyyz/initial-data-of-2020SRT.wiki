@@ -1,0 +1,105 @@
+===基本信息===
+*'''论文标题'''：自动驾驶技术节能减排效益分析
+
+*'''专业'''：环境工程
+
+*'''毕业时间'''：2019年
+===中文摘要===
+近年来,伴随着人工智能等领域的兴起,自动驾驶技术蓬勃发展,成为未来汽车发展的重要趋势。国内外多地已陆续出台政策,推动自动驾驶汽车的研究与测试。在颠覆未来人们出行方式的同时,自动驾驶也将带来一系列能源环境影响。本研究旨在基于乘用车实际出行规律,探究影响车辆能耗的因素,并评估自动驾驶技术的节能环境效益,为其未来发展提供参考本研究采用 FASTSIM模型,输入车辆参数与出行速度曲线,模拟ICEV与BEV的能耗。基于大量的实际出行数据构建北京典型行驶工况,表征区域行驶特征;提取出行链数据,反映个体出行规律。利用多元线性回归方法,探究行驶平均速度、激进因子对两种车型的能耗影响;改变辅助负载情景,分析影响变化。综合车辆子系统和运行层面构建自动驾驶技术情景,评估区域节能减排效益,解析不同因素的影响,并分析个体能耗变化的差异。
+本研究发现,随着行驶平均速度升高,车辆能耗先降低后升高;激进因子越高,车辆能耗越高;辅助负载增加将使低速行驶车辆的能耗极大升高。自动驾驶技术可使ICEV能耗整体降低6.9%,BEV降低4.6%,使ICEV燃料生命周期GHG排放由265降至248gCO2e/km,BEV由121降至1158CO2e/km。其中, 自动驾驶改善行驶特征可引起ICEV能耗降低11.6%~24.0%,BEV9.8%~21.19%, 但将被增加的辅助负载分别抵消4.9%~11.6%、5.4%~12.2%。此外,5%的出行链贡献了ICEV23%、BEV32%的总节能值,自动驾驶的节能减排效益集中于少数低速、激进的出行链。未来自动驾驶技术的发展应同时关注优化行驶方式与设备节能,实现更高的节能减排效益。
+
+===英文摘要===
+With the rise of related areas like Artificial Intelligence Connected and Automated Vehicle( CAV) technology has flourished and become the mainstream of auto industry development. Policies were issued in many countries to support the research and testing of CAVS. Along with the convenience CAV will bring, it may also arouse a series of energy and environmental impacts. Based on real-world driving patterns, the purpose of this study is to investigate the factors that affect vehicle energy consumption, and to evaluate the energy and environmental benefits of CAV technology In this study, FASTSIM model is used to input vehicle parameters and travel data to simulate the energy consumption of ICEV and BEV. Typical driving cycles for the city are developed based on a large number of real-world driving data, and trip chains are extracted to depict individual driving patterns. Using the Multiple Linear Regression method, average velocity and aggressiveness factor are applied to simulate energy consumption of '''both vehicles<sup>[WC]</sup>''', where auxiliary load impact is added as well. '''Then set<sup>[IS]</sup>''' CAV scenarios according to the change of vehicle level and sub-system level, based on which estimate regional energy and environmental impacts as well as individual differences It is found that the CAV technology can achieve 6.9e/ energy saving for ICEV and 4.6 for BEV Fuel-cycle GHG emissions are reduced from 265 to 248 g Co2e/km for ICEV, and from 121 to 115 g Co2e/km for BEV. Thereinto, driving pattern improvement accounts for 1160-24. 0%o saving for ICEV and 9. 80-21.Io saving for BEV, which is offset by auxiliary load increase by 4.9%0-11.6%o and 5.4012.2% respectively. In addition, 5%o travel chains contribute to 23%(CEV)and 32%o(BEV) total energy savings. The development of CAV is suggested to pay attention to both optimizing driving algorithms and improving energy efficiency of hardware.
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+|     
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|     
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+| 1    
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+| 1    
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+| 1    
+|}
