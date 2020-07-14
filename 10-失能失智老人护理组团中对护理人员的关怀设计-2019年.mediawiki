@@ -1,0 +1,105 @@
+===基本信息===
+*'''论文标题'''：失能失智老人护理组团中对护理人员的关怀设计
+
+*'''专业'''：建筑学
+
+*'''毕业时间'''：2019年
+===中文摘要===
+失能失智老人护理工作繁琐而情況多变,对护理员专业能力要求极强,而国内相关养老设施对护理人员的身心健康关注度较低,导致护理人员工作冷漠、工作满意度低甚至离职现象频繁出现。通过一些简单的护理组团平面调整措施:缩短流线,增加电视机和多种家具组合,布置一间休息室,改善向南活动环境等就能够改善护理人员的工作感受,避免过度消耗,从而改善整个养老机构运营效果。
+
+===英文摘要===
+The care of the disabled and demented elderly is so complicated and '''varied<sup>[WC]</sup>''' that it requires '''extremely strong professional nursing ability<sup>[WC]</sup>'''. However, the domestic '''old-age<sup>[WC]</sup>''' facilities pay low attention to the physical and mental health of the nursing staff, resulting in '''common indifferent work<sup>[WC]</sup>''', low job satisfaction and even resignation.
+Actually, by adopting some simple measures to adjust nursing '''unit plane<sup>[WC]</sup>''', such as shortening the '''working streamline<sup>[WF]</sup>''', setting up a TV set and various furniture combinations, '''and<sup>[CONJ]</sup>''' arranging a duty room, '''improving<sup>[WC]</sup>''' the environment to the south and so on '''can<sup>[WC],[IS]</sup>''' improve the working experience of the nursing staff and avoid excessive physical exertion, thereby improving the operation effect of the whole care house.
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+| 1     
+|-
+| AC   
+| 冠词         
+|     
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|     
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+| 1    
+|-
+| IS   
+| 缺少成分     
+| 1    
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+| 7    
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+| 1    
+|}
