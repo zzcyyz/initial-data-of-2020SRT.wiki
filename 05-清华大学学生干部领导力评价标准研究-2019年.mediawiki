@@ -1,0 +1,114 @@
+===基本信息===
+*'''论文标题'''：清华大学学生干部领导力评价标准研究
+
+*'''专业'''：工商管理
+
+*'''毕业时间'''：2019年
+===中文摘要===
+随着我国在世界的影响力日趋加强,青年领导力将成为影响我国未来国际发展的重要因素,清华大学无疑是中国青年领导力最具代表性的研究样本。
+现有的领导力研究理论和成果大部分都是探索商业领域的精英、团队中的管理者、部队中的军官等成年人样本,但是,围绕大学生这个并未步入社会的青年群体,关于领导力的有效培养、领导力所涵盖的要素,国内外系统的研究比较匮乏作者运用半结构化访谈和文献研究构造问卷,通过问卷调査来收集数据,采用探索性因子分析对数据进行分析解释,构建并验证了清华大学学生干部领导力的结构模型。
+研究主要结果如下：
+1.运用探索性因子分析研究清华大学学生干部领导力的构成。研究结果表明,清华大学学生千部领导力由三个维度构成,分别是愿景鼓舞、服务奉献、任务处理。
+2.从维度上来看,愿景鼓舞与日前西方领导力研究理论中变革型领导力的理想化影响相对应,服务奉献与服务型理论的关系维度相对应,并且这两个维度在目前的领导力模型研究当中都有所应用。
+3.本研究总结出的清华大学学生干部领导力评价标准与国内外已实践的领导力模型基本相验证,并且与变革型领导理论和服务型领导理论对领导力行为的归类总结相对应。构建的清华大学学生干部领导力测评问卷的质量也得到了数据的支撑。该问卷的评价标准清晰、应用便捷、适宜在学校环境中进行大范围的测评。
+4.了解了清华大学学生干部领导力的特点和组成部分,学校的各级部门就可以有重点的实行各种方案来指导、提升大学生的领导力。
+
+===英文摘要===
+With the increasing influence of our country in the world, youth leadership will become an important factor affecting the future international development of our country. '''Tsinghua University<sup>[OT]</sup>''' is undoubtedly the most representative research sample of Chinese youth leadership Most of the existing leadership research theories and results are samples of adults who explore the business field, '''managers<sup>[IS]</sup>''' in the team, officers in the army, etc''',<sup>[PT]</sup>''' but around college students, a youth group that has not yet entered the society. There is a lack of systematic research on the effective cultivation of leadership and the elements covered by leadership at home and abroad The author uses semi-structured interviews and literature research to construct questionnaires, collects data through questionnaires, analyzes and explains the data by exploratory factor analysis, '''constructs<sup>[IS]</sup>''' and validates the structural model of student cadre leadership in Tsinghua University The main results of the study are as follows.
+First of all, exploratory factor analysis is used to study the leadership composition of student cadres in Tsinghua University. The results show that the leadership of student cadres in Tsinghua University is composed of three dimensions, namely, vision encouragement, service dedication and task processing.
+Secondly, from the perspective of dimension, Vision inspiration corresponds to the idealized influence of transformational leadership in the current western leadership research theory, and the relationship between service dedication and service-oriented theory corresponds to the dimension of the relationship between service dedication and service-oriented theory. And these two dimensions are applied in the current leadership model research.
+Thirdly, the evaluation criteria of '''leadership<sup>[AC]</sup>''' of student cadres in Tsinghua University are basically verified with the leadership models that have been practiced at '''home and abroad<sup>[WC]</sup>''', and correspond to the classification and summary of leadership behavior by transformational leadership theory and service leadership theory. The quality of Tsinghua University student cadre leadership evaluation questionnaire is also supported by the data. The evaluation standard of the questionnaire is clear''',<sup>[PT]</sup>''' the application is convenient, and it is suitable for large-scale evaluation in the school environment
+In the end, '''By<sup>[CP]</sup>''' the application of the characteristics and components of the leadership of the students in Tsinghua University, the departments at all levels of the school can focus on various programs to guide and improve the leadership of the college students.
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+| 1    
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+| 2    
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+| 1    
+|-
+| PT   
+| 标点符号     
+| 2    
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+| 1    
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+| 1     
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+|     
+|}
