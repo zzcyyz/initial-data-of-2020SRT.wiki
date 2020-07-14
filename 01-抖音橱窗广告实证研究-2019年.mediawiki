@@ -1,0 +1,104 @@
+===基本信息===
+*'''论文标题'''：抖音橱窗广告实证研究
+
+*'''专业'''：新闻学
+
+*'''毕业时间'''：2019年
+===中文摘要===
+随着内容电商时代的来临,各类社交化内容平台开始逐步建立其电商入口, 如抖音短视频平台于2018年三月上线“购物车”功能,用户可从短视频中直接链接至电商平台,了解相关商品,进而为内容流量变现开拓新的路径。“短视频+ 电商”的内容电商模式并不陌生,但倘若与现己高度发展的图文内容电商相比, 其内容上的浅薄和缺陷则相形见绌,“快销”性质明显,还未能完整发挥内容电商的优势。从目前的学术研究和行业观察来看,对于内容电商的研究和分析尚较浅薄,并且缺乏实证研究。在短视频内容电商方面的研究更是屈指可数,而短视频内容电商正处于“野蛮生长”的状态,当前,引导和构造一个良性的竞争环境无论是对内容作者抑或电商商家和消费者而言都十分重要。因此,本文将以抖音短视频内容电商的现状和发展作为研究核心,对抖音内容电商的整体面貌作出描绘和概述,并对其进行一定的理论评估,力求对相关研究领域作出一点参考和贡献本文以抖音热门橱窗广告作为研究对象,通过解释式序列设计的混合研究方法,対所抽取的样本进行定量及定性的内容分析,并结合手段一目的链理论进行解读。研究样本呈现出较为严重的同质化内容,热门橱窗广告之间的传播效果差距也较大,说明抖音橱窗广告的发展尚不饱和,还有较大的上升空间。另外,通过定性分析,样本橱窗广告的传播效果与其内容质量与广告质量的结合呈现出定的关联,在此基础上拓展和延申,笔者提出内容电商传播效果象限模式,强调内容电商中广告与内容之间的有机结合,通过控制两者间的平衡以适应不同的传播需求。另外,该传播效果象限模式也能促进内容电商对广告与内容的双向深耕有一个深刻的理解,这是提升传播效果、促进转化率的关键。
+
+===英文摘要===
+With the advent of the era of content e-commerce, many kinds of social content platforms have begun to gradually establish their e-commerce portals. For example, the shopping cart"function of DOUYIN which is a short video platform '''has been launched<sup>[VT]</sup>''' in March 2018. The users can directly link to the e-commerce platform from the short video to learn about relevant goods, which will develop the profitability of the content flow From the current academic research and industry observation, the research and analysis of content e-commerce is still relatively shallow, and there is a lack of empirical research. The content e-commerce of short video is in the state '''of"natural growing"currently<sup>[VT]</sup>''', the guidance and construction of a benign competitive environment is very important for '''both content authors and e-commerce businesses and consumers<sup>[WC]</sup>'''. Therefore, this paper will take the current situation and development of content e-commerce on DOUYIN as the research core. describe and summarize the overall appearance of content e-commerce on DOUYIN, and make some theoretical evaluation on it. in order to make some reference and contribution to the relevant research field This paper takes the hot video ads on DOUYIN as the research object, carries out the quantitative and qualitative content analysis of the samples through the mixed method of explanatory design, and interprets the samples by combining the MEC theory. The research samples show serious homogenization, and the communication effect difference between those samples is also large, indicating that the development of the hot ads on DOUYIN is not yet saturated, and there is a large room for improvement In addition, the samples' communication effect is related to the combination of its content quality and advertising quality. Therefore, according to the requirements, the communication effect can be strengthened by controlling the quality and quantity of the content and advertising. A deep understanding of the organic combination between short video content and commodities is the key to improve the communication effect and '''promote profits<sup>[WC]</sup>'''.
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+|     
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+| 1     
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+| 2    
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+| 1     
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+| 1    
+|}
