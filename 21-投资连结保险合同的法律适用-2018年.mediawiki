@@ -1,0 +1,104 @@
+===基本信息===
+*'''论文标题'''：投资连结保险合同的法律适用
+
+*'''专业'''：法学
+
+*'''毕业时间'''：2018年
+===中文摘要===
+本文以投资连结保险近年来的发展为背景,在收集和整理现有文献的基础上进行综述,概括出目前理论界已经取得的研究成果及仍然存在的法律适用问题上的争议。从投资连结保险的概念出发,指出其所具有的保险和投资双重属性,详细论述了投资连结保险不同程度涉及的保险、信托和证券属性,并与传统人身保险产品进行比较,认为其中的投资账户部分已经明显逸出了保险的范畴而具有投资的性质。针对投资连结保险能否适用《保险法》、如何进行投资相关法律法规礻充适用的问题,本文着重讨论了《保险法》对投保人特殊保护制度的适用问题, 从保护原因、方式和结果等方面进行逐一分析。通过反思己有的观点和论述,本文对问题的本质进行了分析和厘清,尝试构造出法律适用与相互让位、协调的路径,提出了法律适用判断的标准和依据,为司法实践提供了解决问题的思路。
+
+===英文摘要===
+On the background of the development of the investment-linked insurance in recent years, this article summarizes the research results obtained by the current theorists and the disputes on the existing problems of legal application on the basis of collecting and sorting out the existing literature. Starting from the concept of the investment-linked insurance, this article points out the dual properties of insurance and investment that it possesses, and discusses in detail the insurance, trust and securities properties involved in the different '''degree<sup>[SP]</sup>''' of it. Compared with the traditional life insurance products, it is believed that the part of the investment account has clearly escaped from the category of insurance and belongs to the nature of investment. Considering whether the insurance law is applicable to the investment-linked insurance and how to apply the relevant laws and regulations in the investment field, this article focuses on the application of the special protection that the insurance law gives to the policyholders, and analyzes the reasons, methods and the results of this protection. By rethinking the existing views and discussions, this article analyzes and clarifies the essence of the problem, tries to construct the way of '''law application<sup>[WC]</sup>''' and coordination, and gives the criteria and the basis for determining the legal application, to provide solutions for the juridical practice.
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+|     
+|-
+| SP   
+| 单复数       
+| 1     
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+| 1    
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+|      
+|}
