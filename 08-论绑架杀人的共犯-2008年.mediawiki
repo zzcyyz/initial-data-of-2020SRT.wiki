@@ -1,0 +1,105 @@
+===基本信息===
+*'''论文标题'''：论绑架杀人的共犯
+
+*'''专业'''：法学
+
+*'''毕业时间'''：2008年
+===中文摘要===
+绑架杀人罪即刑法第239条第1款后半句规定的“杀害被绑架人”。绑架杀人行为由绑架和故意杀人两行为构成，属于结合犯。未参与绑架行为的人中途参与杀人行为的，成立故意杀人罪的共犯；后行为人独立实施杀人行为的，前行为人与后行为人成立绑架杀人罪的共犯；前行为人杀人后，后行为人加入的，后行为人只对加入后的行为承担责任；绑架行为人中的一方独立实施杀人行为的，视另一方有无共同故意、共同行为或者有无保护被绑架人生命的作为义务，判断另一方是否成立绑架杀人罪的共犯。
+
+===英文摘要===
+The crime of kidnapping murder is "the killing of kidnapped people" in the latter phrase of the Penal Code Article 239, paragraph 1. It is a combination crime constituted by kidnapping and intentional homicide. '''perpetrators<sup>[CP]</sup>''' who are not involved in the kidnapping but take part in the killings, only establish an accomplice to the crime of intentional '''homicide<sup>[TP]</sup>'''.The '''poeple<sup>[SM]</sup>''' who are not involved in the kidnapping but commit intentional homicide themselves,set up the collusive crime of kidnapping murder with the people who '''comimt<sup>[SM]</sup>''' kidnapping.After the people who commit kidnapping kill the victims, the sequela is only responsible for the actions after his '''entry;If<sup>[CP]</sup>''' some of the criminals of kidnapping kill victims independently, judging whether the others set up an accomplice to the crime of kidnapping murder depends on whether there is  '''co-intentional, common acts<sup>[CP]</sup>''' and the obligations of protection the victims’lives.
+
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+|     
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+| 2    
+|-
+| PT   
+| 标点符号     
+| 1    
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+| 2     
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+|     
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+| 1     
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+|      
+|}
