@@ -1,0 +1,108 @@
+===基本信息===
+*'''论文标题'''：夫妻共同债务的认定规则研究
+
+*'''专业'''：法学
+
+*'''毕业时间'''：2019年
+===中文摘要===
+结合我国婚后所得共同制的制度背景和《婚姻法》第41条,夫妻共同债务的基础应定位为夫妻共同体利益之目的。我国夫妻共同债务认定规则的变迁具有明显的实践导向色彩。为解决离婚逃债问题,《婚姻法司法解释(二)》第24条确立了共同债务推定规则。为解决虚构债务侵占债务人配偶财产问题,《关于审理涉及夫妻债务纠纷案件适用法律有关问题的解释》(“《2号文》”)采取类型化区分思路,标志着从共债推定到个债推定的基本立场转变通过研究逾300份司法判决,发现《2号文》所确立的规则在实践中未能得到完全贯彻:数额大小成为判断是否满足家庭日常生活需要的主要标准;本应由夫妻一方承担的用于家庭日常生活的证明责任常被分配给债权人:许多法院甚至将无共同意思表示的债务一概推定为个人债务。同时《2号文》也在内外部关系中带来严重不公:共同债务的认定标准极其严格,债权人难以推翻个债推定,为离婚逃债打开方便之门,危害了交易安全和效率:对债务人配偶的过度保护与其共享经营收益的期待不匹配,造成内部关系中利益分配不均衡。
+基于《2号文》的司法实践及权利与义务相一致之原则,本文主张除了在共同意思表示和家事代理的场合债权人还需要对共同意思表示的存在和债务满足日常家事需要的适当性承担证明责任外,夫妻共同债务的认定应回归到共债推定规则,将证明资金实际用途的证明责任分配给夫妻一方。这样的安排更符合证明责任分配的公平性要求,避免了过分强调共债共签带来的极高的交易成本。
+为回应对于共债推定规则之不足的批评,本文从三个方面提出解决思路:其是以抽象的立法语言为债务人及其配偶推翻共债推定提供更多的反证路径,具体反驳方式应根据共同债务类型及其基础的不同而不同。其二是在基于共享共同财产之收益而承担共同债务的场合债务人配偶应以夫妻共同财产为限向债权人承担“有限责任”,以避免离婚后背负高额债务的极端不公平现象。其三是进步完善非举债方配偶向债务人进行追偿的权利,在内部追偿诉讼中将债务推定为个人债务并将资金用途的证明责任分配给债务人,具体的可追偿数额应根据夫妻离婚协议或内部关系中最终确定的债务类型确定。
+
+===英文摘要===
+Considering the institutional background of the community property system in China and Article 4I of the Marriage Law of the Peoples Republic of China, the basis of the community debt should be defined as the purpose of serving the community interests. The transformation of the community debt rules in China has been obviously practice-oriented. In order to solve the problem of debt evasion by divorce, Article 24 of Interpretation of the Supreme People's Court on Several Issues Concerning the Application of the Marriage Law of the Peoples Republic of China (11) ("Interpretation I/ )establishes the community debt presumption In order to solve the problem of embezzlement of debtors spouses property by fictitious community debt, Interpretation of the Supreme People' s Court on Issues concerning the Application of Law in the Trial of Cases Involving Marital Debt Disputes(Rule No.2)adopts the idea of typification and marks the transformation from the presumption of community debt to the presumption of personal debt Through the study of more than 300 judicial decisions, it is found that the Rule No. 2 has not been completely followed in practice. The amount standard has become the main criterion for judging whether the debt serves the family's need in daily life Many courts distribute the burden of proof for whether the debt has been used to serve family's need in daily life to the creditors, which should have been borne by the spouses according to Rule No. 2. And many courts even directly adopt personal debt presumption for debts with no common expression of will, without considering whether family's need in daily life has been served. Meanwhile, Rule No. 2 also brings serious injustice in internal and external relations: it is difficult for creditors to overturn the presumption of personal debt and the standard of community debt is extremely strict, which opens a convenient door for debt evasion by divorce and endangers transaction safety and efficiency; on the other hand, the over-protection of the debtor's spouse does not match their expectations of sharing operational income, resulting in uneven distribution of interests in the internal relations between spouses.
+Based on the judicial practice of Rule No. 2 and the principle of the balance of rights and obligations, this article advocates that, except for the situations of '''expression<sup>[AC]</sup>''' of common will or family agency, where the creditors should bear the '''burden of proof of the existence of the expression of common<sup>[WC]</sup>''' will or the appropriateness of the debt to meet the daily household needs, the community debt presumption should apply, and the burden of proof of the actual use of funds should be distributed to the spouses. This arrangement complies with the fairness requirement of the burden of proof distribution, avoids the high transactional cost caused by over-emphasizing on the co-signing of debts, and has experience from other countries to learn from in the perspective of comparative law In response to the criticism on the community debt presumption rule, this article puts forward three solutions. (1) '''Provide <sup>[IS]</sup>'''more refutation methods for spouses to challenge the community debt presumption by abstract legislative language. The specific ways of refutation vary according to the types of community debt and their basis. (2 )For community debts based on the sharing of the proceeds of community property, the debtors spouse should assume"limited liability"by his/her share in the community to creditors, so as to avoid the extreme unfairness of carrying high debts after divorce. (3) '''Further improve<sup>[IS]</sup>''' the right of non-debtor spouses to recover debts from debtors. '''Presume<sup>[IS]</sup>''' debts as personal debts and distribute the burden of proof of the use of funds to debtors in internal recovery proceedings. The specific recoverable amount should be determined according to the divorce agreement or the type of debts ultimately determined in internal proceedings.
+ 
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+| 1    
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+| 3    
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+| 1    
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+|      
+|}
