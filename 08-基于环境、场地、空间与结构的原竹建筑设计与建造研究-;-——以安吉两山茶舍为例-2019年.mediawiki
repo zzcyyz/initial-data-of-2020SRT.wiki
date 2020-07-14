@@ -1,0 +1,113 @@
+===基本信息===
+*'''论文标题'''：基于环境、场地、空间与结构的原竹建筑设计与建造研究 ; ——以安吉两山茶舍为例
+
+*'''专业'''：环境工程
+
+*'''毕业时间'''：2019年
+===中文摘要===
+竹作为建筑材料自古以来被运用于居住、生活中的各个领域:亭子、观景台廊道、浮桥等形式。并且,由于竹材的原生形态肌理和强精神属性,在现代建筑中也在得到越来越广泛的应用,无论是铺地,结构,屋面,还是更细致的装饰面, 家具部品,竹材都能通过加工胜任其角色。国内外建筑师在原竹建筑方面的实践也在得到更多的关注。
+随着竹制品重新走入人们的视野,国际竹藤组织(INBAR)在推出竹材使用导则的同时,也在与国际标准化组织(ISO)共同努力制定原竹建筑的规范条例。
+在政府和国际组织对竹材发展的积极推动下,竹子作为绿色建材在建筑业的应用必将会有广阔的发展前景并且,借助2017年安吉举办的中国高校竹设计建造大赛,笔者于2017年5 月-2018年4月以项目主创团队一员的身份,参与了一个原竹建筑项目的完整过程,对原竹建筑也有了一些身体力行的理解与感触,借此机会分享出来供大家共同探讨。
+本文旨在通过以下四个部分,探究原竹建筑在环境、场地、空间与结构方面的特点以及相对应的设计方法。
+第一部分,介绍竹材本身的特性以及与之相对应的在原竹建筑中节点和结构的设计方式,还有与之配套的加工与建造方法。
+第二部分,原竹建筑空间营造案例研究,包括国内外建筑师的实践以及背后的建造竞赛发展和原竹建筑技术的探索,以及相似自然条件下,不同建筑师原竹建筑作品和设计原则的对比研究。
+第三部分,介绍笔者所在团队的原竹建筑实践作品一一安吉两山茶舍的设计, 建造与使用过程,包括原竹建筑设计各个阶段的诸多细节探讨。
+第四部分,通过案例研究与自身实践经历,总结归纳原竹建筑设计中的要点, 以及未来竹材广泛应用需要突破的壁垒。
+
+===英文摘要===
+Bamboo, as a building material, has been used in various fields of living and life since ancient times: pavilions, viewing platforms, corridors, floating bridges and so on.
+In addition, bamboo has been widely used in modern architecture because of its original form, texture and strong spiritual properties. From foundation to frame structure, from frame system to roof truss, from floor to furniture, to external cladding and interior decoration and cabinet, bamboo is in every place. More attention has been paid to the practice of bamboo architecture by architects at home and abroad In recent years, the International Bamboo and Rattan Organization (INBAR)has not only published technical reports on bamboo architecture design, but also worked with the International Standardization Organization (SO)to formulate relevant standards and norms for bamboo architecture. Under the active promotion of development of bamboo by the government and international organizations, application of bamboo as a green building material in the construction industry will have broad prospects for development.
+Moreover, it is very fortunate that, with the help of the Bamboo Design and Construction Competition of Chinese Universities held in Anji in 2017, the author participated in the whole process of a bamboo construction project as a member of the projects main creative team from May 2017 to April 2018, and also had some practical understanding and feeling of bamboo architecture, so as to take this opportunity to share it for everyone to learn together This paper aims to explore the characteristics of bamboo architecture in environment, site, space and structure and the corresponding design methods through the following four parts The first part introduces the characteristics of bamboo and the corresponding design methods of joints and structures in bamboo buildings, as well as the corresponding processing and construction method The second part is the case study of bamboo architectural space construction including the practice of architects at home and abroad, the development of construction competition and the exploration of bamboo architectural technology, and the comparative study of different architects bamboo architectural works and design principles under similar natural conditions The third part introduces the design, construction and use process of Anj Liangshan Teahouse, which is the bamboo architectural practice work of the authors team, including many details of bamboo architectural design at various stages The fourth part summarizes the main points of bamboo architecture design and the barriers to be broken through in the '''future wide application<sup>[WO]</sup>''' of bamboo through case studies and practical experience.
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+|     
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|     
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+| 1    
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+|     
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+|     
+|}
