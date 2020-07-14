@@ -100,5 +100,5 @@ With the advent of the era of content e-commerce, many kinds of social content p
 | rowspan="1" | 特殊问题
 | IT   
 | 翻译缺失     
-| 1    
+|     
 |}
