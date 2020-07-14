@@ -46,7 +46,7 @@ There is a growing concern for environmental problems and '''urgent need<sup>[AC
 |-
 | VT   
 | 时态         
-| 1     
+|      
 |-
 | ST   
 | 时态不统一   
@@ -87,12 +87,12 @@ There is a growing concern for environmental problems and '''urgent need<sup>[AC
 |-
 | WC   
 | 词汇选择     
-| 2    
+|     
 |-
 | rowspan="2" | 排版/撰写错误
 | TP   
 | 排版错误     
-| 1     
+|      
 |-
 | OT   
 | 其他错误     
@@ -101,5 +101,5 @@ There is a growing concern for environmental problems and '''urgent need<sup>[AC
 | rowspan="1" | 特殊问题
 | IT   
 | 翻译缺失     
-| 1    
+|     
 |}
