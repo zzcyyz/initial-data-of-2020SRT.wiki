@@ -1,0 +1,105 @@
+===基本信息===
+*'''论文标题'''：试论清代法律中的“戏杀”;
+
+*'''专业'''：法学
+
+*'''毕业时间'''：2018年
+===中文摘要===
+“六杀”是中华法系区别于其他法系的最为独特的罪行体系。其中,“戏杀”极为特别,即是指在相互自愿的情形下,犯罪行为人在与他人共同参与的可能导致他人死亡的游戏活动中,其实施的行为最终造成他人死亡的危害后果。“戏杀”在唐律中形成了规范化的法律规范,后又经过历代的修改增减,最终在清代法律中形态成熟。
+本文旨在通过参照现代刑法理论,从客观要件和主观要件的角度剖析清代法律中“戏杀”罪行的构成:同时,通过研究《刑案汇览》中所记述的相关案例, 比较并区分“戏杀”与“斗杀”、“过失杀”在主观恶意上的差异:最终,归纳出清代法律中戏杀罪的界分,并明晰以清律“戏杀”为代表的中华法系情境法在与现代刑法比较下的特点。
+
+===英文摘要===
+The"six traditional Chinese homicides"system is the most unique crime system in Chinese traditional criminal law. which distinguishes itself from other homicide crimes in other legal systems. Among all these six homicides, ''' "Xisha"<sup>[CP]</sup>'''is the extremely special one, that is, in the game activities of mutual voluntariness, which may lead to the death of participants, criminal actor engages in with other people, and his behaviors eventually cause the victims death. "Xisha " had been formed as a standardized legal norm in the Tang Dynasty. From then on, '''its definition had been increased<sup>[WC]</sup>''' or decreased through successive revisions. It eventually became mature in the laws of the Qing Dynasty By referring to modern criminal law theories, this article aims to analyze the compositions of the"Xisha"in the laws of the Qing Dynasty from the perspectives of objective elements as well as subjective elements. Meanwhile, by '''doing the study of<sup>[WC]</sup>''' the related cases described in the“ Criminal Cases Review”(“ Xing An Hui Lan”),the comparison and differentiation among"Xisha and"Dousha as well as"Guo Shisha are made. In the end of this article, the definition of"Xisha"in the laws of Qing Dynasty is summed up; at the same time, compared with other modern law systems, the characteristics of '''legal mode<sup>[AC]</sup>''' of"situation law'' in Chinese laws, which represented b Xisha"are clarified
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+| 1    
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+|     
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+| 1    
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+| 2    
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+|      
+|}
