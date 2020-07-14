@@ -1,0 +1,106 @@
+===基本信息===
+*'''论文标题'''：“去识别化的个人信息”不受刑法保护吗?
+
+*'''专业'''：法学
+
+*'''毕业时间'''：2019年
+===中文摘要===
+当下我国刑事司法实务界与刑法学界对于个人信息去识别化以及再识别化等极有可能侵犯公民个人信息的行为严重缺乏关切。但去识别化个人信息应当受到刑法保护。侵犯公民个人信息罪的法益既不是超个人法益,也不是混合法益或隐私权法益,而是个人信息权。个人信息权的核心包括两个方面:公民对“敏感信息”的支配权、自我决決定权与防御权:以及公民对于“一般信息”的防御权。在既有的“侵害+概率”标准的基础上,应当添加“一般社会交往”标准用于界分“敏感信息”与“一般信息”。
+去识别技术的不彻底性以及我国在规制去识别以及再识别等行为的规范与标准的匮乏,使得公民个人信息权始终面临着被侵害的巨大风险。公民对于个人信息的支配权、决定权和防御权决定了去识别化个人信息必须受到刑法保护。再识别行为及其难易程度是去识别化个人信息与可识别个人信息之间的关键联结点, 刑法应当以去识别化个人信息提供者和接收者作为被规制的主体,在确立个人信息去识别化“法律一技术”标准的基础上,对“公民个人信息”和“非法获取”等构成要件要素进行适当地扩张解释,以此建构去识别化个人信息刑法保护的完善模式。
+
+===英文摘要===
+Currently there is not enough concern on personal information, which is de-identified or re-identified, in China. However, personal information which '''are<sup>[SV]</sup>''' de-identified should be protected by criminal law. The legal interest of Article 253(1) of criminal law is not public interest or mixed interests or citizens privacy, but a new type of right to "citizen s personal information. Two attributes consist in the right to citizens personal information. The first is the right to control and self-determinate the sensitive information; the second is the right to prohibit his/her"usual information from being unreasonably used. Now the standard to distinguish between"sensitive information and"usual information " is '''principle<sup>[AC]</sup>''' of"harm and probability". However, it is necessary to add another one: principle of"usual social interaction Nowadays, the technology of de-identification is not perfect, and the technology of re-identification is of high probability. Besides, we are lack of relevant laws to regulate the technologies above in China. Therefore, right to"citizens personal information can be easily infringed. If citizens want to control and self-determinate their personal information, the personal information which is de-identified must be protected by criminal law. The re-identification and the extent of difficulty are essential points that link the process of de-identification and identification. The providers and receivers of de-identified personal information should be regarded as the subjects in criminal law.
+Basing on the standard of"law and technology "that is applied to the de-identified personal information, we should expand the scope of citizen's personal information and"illegally obtaining to construct a more efficient protecting pattern
+
+===错误统计===
+
+{| class="wikitable"
+! 组别
+! 缩写 
+! 错误名称     
+! 频数 
+|-
+| rowspan="14" | 语法错误
+| WF   
+| 词性         
+|      
+|-
+| AC   
+| 冠词         
+| 1    
+|-
+| SP   
+| 单复数       
+|      
+|-
+| CN   
+| 可数不可数   
+|      
+|-
+| SV   
+| 主谓一致     
+| 1    
+|-
+| VC   
+| 语态（分词） 
+|     
+|-
+| VT   
+| 时态         
+|      
+|-
+| ST   
+| 时态不统一   
+|      
+|-
+| PREP 
+| 介词         
+|     
+|-
+| CONJ 
+| 连词         
+|     
+|-
+| IS   
+| 缺少成分     
+|     
+|-
+| WO   
+| 语序         
+|     
+|-
+| CP   
+| 大小写       
+|     
+|-
+| PT   
+| 标点符号     
+|     
+|-
+| rowspan="3" | 语言/翻译错误
+| SM   
+| 拼写错误     
+|      
+|-
+| ABBR 
+| 缩写不规范   
+|      
+|-
+| WC   
+| 词汇选择     
+|     
+|-
+| rowspan="2" | 排版/撰写错误
+| TP   
+| 排版错误     
+|      
+|-
+| OT   
+| 其他错误     
+|      
+|-
+| rowspan="1" | 特殊问题
+| IT   
+| 翻译缺失     
+| 1    
+|}
