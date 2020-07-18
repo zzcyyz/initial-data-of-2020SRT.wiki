@@ -83,7 +83,7 @@ The question addressed by the paper is whether standard procedures and widely ac
 | rowspan="3" | 语言/翻译错误
 | SM   
 | 拼写错误     
-|      
+| 1     
 |-
 | ABBR 
 | 缩写不规范   
