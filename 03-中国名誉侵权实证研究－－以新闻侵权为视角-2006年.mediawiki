@@ -92,7 +92,7 @@ A research method of case analysis is adopted in this article. After reviewing e
 |-
 | WC   
 | 词汇选择     
-|     
+| 2    
 |-
 | rowspan="2" | 排版/撰写错误
 | TP   
